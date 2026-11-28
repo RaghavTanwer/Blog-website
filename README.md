@@ -8,6 +8,30 @@ This project was developed as part of **Day 69** of the course, focusing on buil
 
 [Visit the Blog Website](https://blog-website-ynp7.onrender.com)
 
+## 🔑 Demo Admin Credentials
+
+You can log in using the demo admin account to explore the blog management functionality.
+
+| Field | Value |
+|---|---|
+| Email | `admin@gmail.com` |
+| Password | `admin123` |
+| Role | Admin |
+
+### Admin Capabilities
+- Create new blog posts.
+- Edit existing blog posts.
+
+### How to Test
+1. Visit the [Live Website](https://blog-website-ynp7.onrender.com).
+2. Log in using the demo admin credentials above.
+3. Navigate to the option for creating a new post.
+4. Fill in the title, subtitle, image URL, and blog content.
+5. Publish your post.
+6. You can also edit existing posts using the edit option.
+
+**Note:** This is a public demo account. Please avoid entering personal or sensitive information.
+
 ## 🛠️ Tech Stack
 
 - **Python** – Backend programming
