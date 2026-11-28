@@ -258,6 +258,5 @@ def about():
 def contact():
     return render_template("contact.html", current_user=current_user)
 
-
 if __name__ == "__main__":
     app.run(debug=False, port=5001)
