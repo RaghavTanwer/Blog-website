@@ -14,8 +14,8 @@ You can log in using the demo admin account to explore the blog management funct
 
 | Field | Value |
 |---|---|
-| Email | `YOUR_DEMO_ADMIN_EMAIL` |
-| Password | `YOUR_DEMO_ADMIN_PASSWORD` |
+| Email | `admin@gmail.com` |
+| Password | `admin123` |
 | Role | Admin |
 
 ### Admin Capabilities
